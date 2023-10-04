@@ -13,7 +13,7 @@
 
 Welcome to the Simple-PHP-Blog wiki!
 
-`<?php`
-`This is code`
-`?>`
+`<?php
+This is code
+?>`
 
