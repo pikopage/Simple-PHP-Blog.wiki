@@ -10,6 +10,6 @@
 1. List!
 2. List
 
-<Bloc0 BLOKK>
+<Bloc0 Next BLOKK>
 
 Welcome to the Simple-PHP-Blog wiki!
